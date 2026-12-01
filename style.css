@@ -1,0 +1,706 @@
+
+/* =====================================
+   CODEGARDEN - DIGITAL GARDEN
+   Designed & Developed by Shrinidhi
+===================================== */
+
+:root {
+    --cream: #f5f3e9;
+    --paper: #fffef8;
+    --forest: #203b2d;
+    --green: #526d4d;
+    --sage: #a9b99a;
+    --lime: #d4e4a8;
+    --text: #26382c;
+    --muted: #7b8375;
+    --line: #e3e4d8;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+::selection {
+    background: var(--lime);
+    color: var(--forest);
+}
+
+/* NAVIGATION */
+
+.navbar {
+    min-height: 88px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    background: rgba(245, 243, 233, 0.94);
+}
+
+.logo {
+    font-family: var(--serif);
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--forest);
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    font-size: 12px;
+    color: var(--muted);
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--forest);
+}
+
+.nav-button {
+    border: 1px solid var(--forest);
+    padding: 11px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: var(--forest);
+    color: white;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 610px;
+    padding: 90px 10%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 70px;
+    overflow: hidden;
+}
+
+.eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--green);
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(48px, 6vw, 76px);
+    font-weight: 500;
+    line-height: 1.13;
+    letter-spacing: -2px;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.closing h2 span {
+    color: var(--green);
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 440px;
+    color: var(--muted);
+    font-size: 14px;
+    margin: 25px 0 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.primary-button {
+    display: inline-block;
+    padding: 14px 24px;
+    background: var(--forest);
+    color: white;
+    border-radius: 30px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: var(--green);
+    transform: translateY(-3px);
+}
+
+.secondary-button {
+    display: inline-block;
+    padding: 13px 22px;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    font-size: 12px;
+}
+
+.secondary-button:hover {
+    border-color: var(--green);
+}
+
+.hero-note {
+    margin-top: 35px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    background: #88a66f;
+    border-radius: 50%;
+}
+
+/* GARDEN ILLUSTRATION */
+
+.hero-art {
+    min-height: 390px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sun {
+    width: 270px;
+    height: 270px;
+    position: absolute;
+    background: #e7e8c9;
+    border-radius: 50%;
+}
+
+.garden-card {
+    position: relative;
+    z-index: 2;
+    width: 280px;
+    min-height: 310px;
+    padding: 30px;
+    text-align: center;
+    background: var(--paper);
+    border: 1px solid rgba(32, 59, 45, 0.08);
+    border-radius: 140px 140px 18px 18px;
+    box-shadow: 0 20px 60px rgba(32, 59, 45, 0.08);
+}
+
+.garden-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.plant {
+    height: 145px;
+    width: 120px;
+    margin: 15px auto;
+    position: relative;
+}
+
+.stem {
+    width: 4px;
+    height: 100px;
+    background: #66845b;
+    position: absolute;
+    bottom: 15px;
+    left: 59px;
+    border-radius: 5px;
+}
+
+.leaf {
+    position: absolute;
+    width: 43px;
+    height: 23px;
+    background: #79976c;
+    border-radius: 100% 0 100% 0;
+    z-index: 2;
+}
+
+.leaf-one {
+    left: 18px;
+    top: 60px;
+    transform: rotate(20deg);
+}
+
+.leaf-two {
+    right: 17px;
+    top: 38px;
+    transform: rotate(75deg) scaleX(-1);
+}
+
+.leaf-three {
+    left: 42px;
+    top: 10px;
+    transform: rotate(-25deg);
+    background: #a3b78d;
+}
+
+.soil {
+    position: absolute;
+    bottom: 8px;
+    left: 15px;
+    width: 90px;
+    height: 14px;
+    background: #d7c9a9;
+    border-radius: 50%;
+}
+
+.garden-card h3 {
+    font-family: var(--serif);
+    font-size: 21px;
+}
+
+.garden-card > p:last-child {
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.floating-star {
+    position: absolute;
+    color: #879a68;
+}
+
+.star-one {
+    top: 45px;
+    right: 20px;
+    font-size: 28px;
+}
+
+.star-two {
+    bottom: 60px;
+    left: 25px;
+    font-size: 22px;
+}
+
+.star-three {
+    top: 100px;
+    left: 35px;
+    font-size: 30px;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    padding: 100px 12%;
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    align-items: center;
+    gap: 70px;
+    background: var(--paper);
+}
+
+.section-heading h2,
+.today-content h2,
+.closing h2 {
+    font-family: var(--serif);
+    font-size: clamp(35px, 4vw, 49px);
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+.intro-text {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 430px;
+}
+
+/* STATISTICS */
+
+.stats {
+    padding: 65px 10%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    border-bottom: 1px solid var(--line);
+}
+
+.stat-card {
+    padding: 20px;
+    text-align: center;
+    border-right: 1px solid var(--line);
+}
+
+.stat-card:last-child {
+    border: none;
+}
+
+.stat-number {
+    display: block;
+    font-family: var(--serif);
+    font-size: 42px;
+    color: var(--forest);
+}
+
+.stat-label {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* DIGITAL GARDEN */
+
+.garden-section {
+    padding: 110px 10%;
+}
+
+.garden-section .section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.garden-section .section-heading > p:last-child {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.garden-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.garden-item {
+    background: var(--paper);
+    padding: 35px;
+    min-height: 290px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.garden-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(32, 59, 45, 0.07);
+}
+
+.garden-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.garden-category {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--green);
+}
+
+.garden-item h3 {
+    font-family: var(--serif);
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.garden-item p,
+.project-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.garden-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* TODAY'S GROWTH */
+
+.today-section {
+    background: var(--forest);
+    color: white;
+    padding: 90px 12%;
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.today-content .eyebrow {
+    color: var(--lime);
+}
+
+.today-content h2 {
+    font-size: 48px;
+}
+
+.today-content > p:not(.eyebrow) {
+    color: #c0cabb;
+    font-size: 13px;
+    margin: 20px 0 28px;
+    max-width: 380px;
+}
+
+.today-content .primary-button {
+    background: var(--lime);
+    color: var(--forest);
+}
+
+.today-decoration {
+    padding-left: 40px;
+    border-left: 1px solid #536658;
+}
+
+.today-decoration span {
+    font-family: var(--serif);
+    font-size: 35px;
+    color: var(--lime);
+}
+
+.today-decoration p {
+    display: inline-block;
+    margin: 0 0 22px 15px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* PROJECTS */
+
+.projects-section {
+    padding: 110px 12%;
+}
+
+.projects-section .section-heading {
+    margin-bottom: 45px;
+}
+
+.project-card {
+    padding: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.project-card h3 {
+    font-family: var(--serif);
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.project-card p {
+    max-width: 500px;
+}
+
+.project-number {
+    font-family: var(--serif);
+    font-size: 70px;
+    color: #dfe5d3;
+}
+
+/* CLOSING */
+
+.closing {
+    text-align: center;
+    padding: 100px 20px;
+    background: #e9ecdc;
+}
+
+.closing-symbol {
+    font-size: 35px;
+    color: var(--green);
+}
+
+.closing h2 {
+    margin-top: 20px;
+}
+
+.closing > p {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 35px 8%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: var(--paper);
+}
+
+.footer > p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.footer-note {
+    font-size: 10px !important;
+}
+
+/* ANIMATIONS */
+
+.hero-content,
+.hero-art {
+    animation: appear 1s ease both;
+}
+
+.hero-art {
+    animation-delay: 0.2s;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 75px 7%;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .intro {
+        grid-template-columns: 1fr;
+        padding: 75px 8%;
+        gap: 25px;
+    }
+
+    .garden-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .today-section {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-art {
+        min-height: 350px;
+    }
+
+    .garden-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .garden-section,
+    .projects-section {
+        padding: 75px 7%;
+    }
+
+    .stats {
+        padding: 40px 5%;
+    }
+
+    .stat-card {
+        padding: 15px 5px;
+    }
+
+    .today-section {
+        padding: 70px 8%;
+    }
+
+    .today-content h2 {
+        font-size: 38px;
+    }
+
+    .project-card {
+        padding: 25px;
+    }
+
+    .project-number {
+        font-size: 40px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
