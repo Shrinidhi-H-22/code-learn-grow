@@ -1,321 +1,467 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="My Digital Garden - A growing journal of coding, learning, creativity and progress.">
+
+    <meta name="description" content="CodeGarden — a personal digital garden documenting coding, learning, projects and growth.">
 
     <title>CodeGarden | A Journey of Growth</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header class="navbar">
-        <a href="#" class="logo">code<span>garden.</span></a>
+<!-- NAVIGATION -->
+<header class="site-header">
+    <nav class="navbar">
+        <a href="#home" class="logo">Code<span>Garden.</span></a>
 
-        <nav>
+        <div class="nav-links">
             <a href="#home">Home</a>
-            <a href="#journey">My Journey</a>
             <a href="#garden">My Garden</a>
+            <a href="#progress">My Progress</a>
             <a href="#projects">Projects</a>
-        </nav>
+        </div>
 
-        <a href="#today" class="nav-button">Today's Growth ↗</a>
-    </header>
+        <a href="#projects" class="nav-button">Explore my work ↗</a>
+    </nav>
+</header>
 
 
-    <!-- Hero Section -->
-    <main>
+<main>
 
-        <section class="hero" id="home">
+<!-- HERO -->
+<section class="hero-section" id="home">
 
-            <div class="hero-content">
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY DIGITAL GARDEN</p>
 
-                <p class="eyebrow">
-                    ✳ A PERSONAL SPACE FOR GROWTH
-                </p>
+        <h1>
+            A journey of<br>
+            <span>growth.</span>
+        </h1>
 
-                <h1>
-                    Little by little,<br>
-                    <span>becoming better.</span>
-                </h1>
-
-                <p class="hero-description">
-                    Welcome to my digital garden — a place where
-                    curiosity grows, ideas bloom, and every small
-                    effort becomes part of something bigger.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#garden" class="primary-button">
-                        Explore my garden ↗
-                    </a>
-
-                    <a href="#journey" class="secondary-button">
-                        My journey
-                    </a>
-                </div>
-
-                <div class="hero-note">
-                    <span class="status-dot"></span>
-                    Currently growing, learning and building.
-                </div>
-
-            </div>
-
-
-            <!-- Garden Illustration -->
-            <div class="hero-art">
-
-                <div class="sun"></div>
-
-                <div class="garden-card">
-
-                    <p class="garden-label">A THOUGHT FOR TODAY</p>
-
-                    <div class="plant">
-                        <div class="leaf leaf-one"></div>
-                        <div class="leaf leaf-two"></div>
-                        <div class="leaf leaf-three"></div>
-                        <div class="stem"></div>
-                        <div class="soil"></div>
-                    </div>
-
-                    <h3>Growth takes time.</h3>
-
-                    <p>
-                        Keep showing up. Your efforts are taking root.
-                    </p>
-
-                </div>
-
-                <span class="floating-star star-one">✳</span>
-                <span class="floating-star star-two">✦</span>
-                <span class="floating-star star-three">✧</span>
-
-            </div>
-
-        </section>
-
-
-        <!-- Introduction -->
-        <section class="intro" id="journey">
-
-            <div class="section-heading">
-                <p class="eyebrow">01 / THE PERSON BEHIND THE GARDEN</p>
-
-                <h2>
-                    Not chasing perfection.<br>
-                    <span>Choosing progress.</span>
-                </h2>
-            </div>
-
-            <p class="intro-text">
-                I believe every great developer starts with curiosity
-                and grows through consistency. This space captures
-                my experiments, lessons, projects and the little
-                victories along the way.
-            </p>
-
-        </section>
-
-
-        <!-- Growth Statistics -->
-        <section class="stats">
-
-            <div class="stat-card">
-                <span class="stat-number">00</span>
-                <span class="stat-label">Days of growth</span>
-            </div>
-
-            <div class="stat-card">
-                <span class="stat-number">00</span>
-                <span class="stat-label">Ideas explored</span>
-            </div>
-
-            <div class="stat-card">
-                <span class="stat-number">00</span>
-                <span class="stat-label">Projects growing</span>
-            </div>
-
-            <div class="stat-card">
-                <span class="stat-number">∞</span>
-                <span class="stat-label">Things to learn</span>
-            </div>
-
-        </section>
-
-
-        <!-- Digital Garden -->
-        <section class="garden-section" id="garden">
-
-            <div class="section-heading">
-                <p class="eyebrow">02 / MY DIGITAL GARDEN</p>
-
-                <h2>
-                    Everything grows<br>
-                    <span>from a little seed.</span>
-                </h2>
-
-                <p>
-                    Every new skill, every experiment and every
-                    completed task is another seed planted.
-                </p>
-            </div>
-
-            <div class="garden-grid">
-
-                <article class="garden-item">
-                    <div class="garden-icon">🌱</div>
-                    <span class="garden-category">CURRENTLY LEARNING</span>
-                    <h3>New Skills</h3>
-                    <p>
-                        Exploring programming concepts and
-                        strengthening my foundations.
-                    </p>
-                    <span class="garden-link">Growing now ↗</span>
-                </article>
-
-                <article class="garden-item">
-                    <div class="garden-icon">🌿</div>
-                    <span class="garden-category">EXPERIMENTS</span>
-                    <h3>Things I Discover</h3>
-                    <p>
-                        Small experiments, creative ideas
-                        and lessons worth remembering.
-                    </p>
-                    <span class="garden-link">Explore ideas ↗</span>
-                </article>
-
-                <article class="garden-item">
-                    <div class="garden-icon">🌳</div>
-                    <span class="garden-category">COMPLETED WORK</span>
-                    <h3>Growing Projects</h3>
-                    <p>
-                        Turning imagination into useful
-                        projects, one step at a time.
-                    </p>
-                    <span class="garden-link">See projects ↗</span>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- Today's Growth -->
-        <section class="today-section" id="today">
-
-            <div class="today-content">
-
-                <p class="eyebrow">03 / TODAY'S LITTLE PROGRESS</p>
-
-                <h2>
-                    Did you plant<br>
-                    something today?
-                </h2>
-
-                <p>
-                    A small coding session, a new concept,
-                    a bug fixed — every effort counts.
-                </p>
-
-                <a href="#projects" class="primary-button">
-                    Continue growing ↗
-                </a>
-
-            </div>
-
-            <div class="today-decoration">
-                <span>01</span>
-                <p>SHOW UP.</p>
-                <span>02</span>
-                <p>LEARN SOMETHING.</p>
-                <span>03</span>
-                <p>GROW A LITTLE.</p>
-            </div>
-
-        </section>
-
-
-        <!-- Projects -->
-        <section class="projects-section" id="projects">
-
-            <div class="section-heading">
-                <p class="eyebrow">04 / THINGS I'M BUILDING</p>
-
-                <h2>
-                    Ideas turning<br>
-                    <span>into reality.</span>
-                </h2>
-            </div>
-
-            <div class="project-card">
-
-                <div>
-                    <span class="garden-category">FEATURED PROJECT</span>
-
-                    <h3>CyberSaathi</h3>
-
-                    <p>
-                        A cybersecurity awareness and detection
-                        project designed to help people identify
-                        suspicious messages and URLs.
-                    </p>
-                </div>
-
-                <span class="project-number">01</span>
-
-            </div>
-
-        </section>
-
-
-        <!-- Closing Quote -->
-        <section class="closing">
-
-            <span class="closing-symbol">✳</span>
-
-            <h2>
-                Trust the process.<br>
-                <span>Enjoy the growth.</span>
-            </h2>
-
-            <p>
-                This garden is a work in progress — just like me.
-            </p>
-
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="footer">
-
-        <a href="#" class="logo">code<span>garden.</span></a>
-
-        <p>Designed & Developed by Shrinidhi</p>
-
-        <p class="footer-note">
-            Made with curiosity, patience and purpose.
+        <p class="hero-description">
+            A little corner of the internet where I learn,
+            build, experiment and grow — one line of code at a time.
         </p>
 
-    </footer>
+        <div class="hero-buttons">
+            <a href="#garden" class="primary-button">Explore my garden ↗</a>
+            <a href="#projects" class="text-button">View my projects</a>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="hero-art">
+            <div class="sun-circle"></div>
+            <div class="plant-stem"></div>
+            <div class="plant-leaf leaf-one"></div>
+            <div class="plant-leaf leaf-two"></div>
+            <div class="plant-leaf leaf-three"></div>
+            <div class="plant-leaf leaf-four"></div>
+            <div class="plant-pot"></div>
+        </div>
+
+        <p class="hero-caption">Growing through curiosity.</p>
+    </div>
+
+    <div class="hero-bottom-note">
+        <span>01 / ALWAYS LEARNING</span>
+        <span>PLANTING IDEAS. GROWING SKILLS.</span>
+    </div>
+
+</section>
 
 
-    <!-- JavaScript -->
-    <script src="script.js"></script>
+<!-- INTRODUCTION -->
+<section class="intro-section">
+
+    <div class="section-label">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+    </div>
+
+    <div class="intro-content">
+        <h2>
+            Not just learning to code.
+            <span>Learning to create.</span>
+        </h2>
+
+        <p>
+            I'm a curious learner exploring the world of technology,
+            programming and creative problem-solving. I believe
+            progress comes from showing up, experimenting and
+            learning something new every day.
+        </p>
+
+        <p>
+            CodeGarden is where I document that journey —
+            the ideas, the challenges, the projects and every
+            little milestone along the way.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- QUICK STATS -->
+<section class="stats-section">
+
+    <div class="stat-item">
+        <span class="stat-number">01</span>
+        <span class="stat-label">Curiosity first</span>
+    </div>
+
+    <div class="stat-item">
+        <span class="stat-number">∞</span>
+        <span class="stat-label">Things to learn</span>
+    </div>
+
+    <div class="stat-item">
+        <span class="stat-number">100%</span>
+        <span class="stat-label">Room to grow</span>
+    </div>
+
+</section>
+
+
+<!-- MY GARDEN -->
+<section class="garden-section" id="garden">
+
+    <div class="section-heading">
+        <p class="eyebrow">02 / MY LEARNING SPACE</p>
+
+        <h2>
+            Seeds of knowledge.<br>
+            <span>Skills in bloom.</span>
+        </h2>
+
+        <p>
+            Every skill begins with curiosity.
+            Here are some of the areas I'm exploring and growing in.
+        </p>
+    </div>
+
+    <div class="garden-grid">
+
+        <article class="garden-card">
+            <span class="garden-icon">⌘</span>
+            <span class="garden-category">PROGRAMMING</span>
+            <h3> Python & Java</h3>
+            <p>
+                Exploring programming fundamentals,
+                logic and building useful applications.
+            </p>
+        </article>
+
+        <article class="garden-card">
+            <span class="garden-icon">⌨</span>
+            <span class="garden-category">WEB DEVELOPMENT</span>
+            <h3>HTML & CSS</h3>
+            <p>
+                Learning to turn ideas into clean,
+                accessible and engaging web experiences.
+            </p>
+        </article>
+
+        <article class="garden-card">
+            <span class="garden-icon">✳</span>
+            <span class="garden-category">INTERACTIVITY</span>
+            <h3>JavaScript</h3>
+            <p>
+                Exploring dynamic websites,
+                interactions and creative functionality.
+            </p>
+        </article>
+
+        <article class="garden-card">
+            <span class="garden-icon">⌕</span>
+            <span class="garden-category">TECHNOLOGY</span>
+            <h3>Cybersecurity</h3>
+            <p>
+                Understanding digital safety,
+                online threats and security awareness.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- TODAY'S GROWTH -->
+<section class="today-section">
+
+    <div class="today-content">
+        <p class="eyebrow">03 / THE DAILY PRACTICE</p>
+
+        <h2>
+            Small steps.<br>
+            <span>Meaningful progress.</span>
+        </h2>
+
+        <p>
+            Growth doesn't happen overnight.
+            It happens when we keep learning, even on ordinary days.
+        </p>
+
+        <a href="#progress" class="primary-button">
+            Track my progress ↗
+        </a>
+    </div>
+
+    <div class="today-quote">
+        <span class="quote-mark">“</span>
+        <p>
+            A little progress each day adds up to big results.
+        </p>
+        <span class="quote-caption">A reminder to keep growing.</span>
+    </div>
+
+</section>
+
+
+<!-- GROWTH TRACKER -->
+<section class="progress-section" id="progress">
+
+    <div class="section-heading">
+        <p class="eyebrow">04 / MY GROWTH JOURNAL</p>
+
+        <h2>
+            Small steps,<br>
+            <span>visible growth.</span>
+        </h2>
+
+        <p>
+            Every learning session counts.
+            Record your efforts and watch your consistency grow.
+        </p>
+    </div>
+
+    <!-- TRACKER STATISTICS -->
+    <div class="progress-stats">
+
+        <article class="progress-stat-card">
+            <span class="progress-stat-label">CURRENT STREAK</span>
+            <strong id="current-streak">0</strong>
+            <span>days</span>
+        </article>
+
+        <article class="progress-stat-card">
+            <span class="progress-stat-label">LONGEST STREAK</span>
+            <strong id="longest-streak">0</strong>
+            <span>days</span>
+        </article>
+
+        <article class="progress-stat-card">
+            <span class="progress-stat-label">TOTAL SESSIONS</span>
+            <strong id="total-sessions">0</strong>
+            <span>learning sessions</span>
+        </article>
+
+    </div>
+
+
+    <!-- CONTRIBUTION CALENDAR -->
+    <div class="contribution-card">
+
+        <div class="contribution-heading">
+            <div>
+                <h3>My consistency calendar</h3>
+                <p>Every square represents a day of learning.</p>
+            </div>
+
+            <strong id="calendar-year"></strong>
+        </div>
+
+        <div id="calendar-months" class="calendar-months"></div>
+
+        <div id="contribution-calendar" class="contribution-calendar"></div>
+
+        <div class="calendar-legend">
+            <span>Less</span>
+            <span class="calendar-level level-0"></span>
+            <span class="calendar-level level-1"></span>
+            <span class="calendar-level level-2"></span>
+            <span class="calendar-level level-3"></span>
+            <span>More</span>
+        </div>
+
+    </div>
+
+
+    <!-- DAILY ACTIVITY FORM -->
+    <div class="activity-card">
+
+        <div class="activity-heading">
+            <p class="eyebrow">YOUR DAILY CHECK-IN</p>
+            <h3>What did you learn today?</h3>
+            <p>Record a small step you took towards your goals.</p>
+        </div>
+
+        <form id="activity-form">
+
+            <div class="activity-form-group">
+                <label for="activity-date">Date</label>
+                <input
+                    type="date"
+                    id="activity-date"
+                    required
+                >
+            </div>
+
+            <div class="activity-form-group">
+                <label for="activity-type">Activity</label>
+
+                <select id="activity-type" required>
+                    <option value="Learning">Learning</option>
+                    <option value="Coding">Coding</option>
+                    <option value="Project">Project work</option>
+                    <option value="Practice">Practice</option>
+                    <option value="Reading">Reading</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="activity-form-group">
+                <label for="activity-note">What did you work on?</label>
+
+                <textarea
+                    id="activity-note"
+                    placeholder="Today I learned..."
+                    rows="4"
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="primary-button">
+                Save today's growth ↗
+            </button>
+
+            <p id="activity-message" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+
+    <!-- RECENT ACTIVITIES -->
+    <div class="recent-activity">
+
+        <div class="recent-activity-heading">
+            <p class="eyebrow">LOOKING BACK</p>
+            <h3>Recent activity</h3>
+        </div>
+
+        <div id="activity-list"></div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section class="projects-section" id="projects">
+
+    <div class="section-heading">
+        <p class="eyebrow">05 / MY WORK & EXPERIMENTS</p>
+
+        <h2>
+            Ideas turning<br>
+            <span>into reality.</span>
+        </h2>
+
+        <p>
+            Every project is a new opportunity to learn,
+            experiment and create something meaningful.
+        </p>
+    </div>
+
+    <div class="github-profile-link">
+
+        <div>
+            <span class="garden-category">MY GITHUB WORKSPACE</span>
+            <h3>Growing one project at a time.</h3>
+            <p>Explore my latest public repositories.</p>
+        </div>
+
+        <a
+            href="https://github.com/Shrinidhi-H-22"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="secondary-button"
+        >
+            Visit my GitHub ↗
+        </a>
+
+    </div>
+
+    <div class="github-project-heading">
+        <h3>My repositories</h3>
+        <span id="github-project-count">Loading projects...</span>
+    </div>
+
+    <div id="github-projects" class="github-project-grid">
+        <p class="github-loading">Growing your project collection...</p>
+    </div>
+
+    <p class="github-update-note">
+        Public repositories are fetched automatically from GitHub.
+    </p>
+
+</section>
+
+
+<!-- CLOSING MESSAGE -->
+<section class="closing-section">
+
+    <p class="eyebrow">06 / THE JOURNEY CONTINUES</p>
+
+    <h2>
+        Keep planting.<br>
+        <span>Keep growing.</span>
+    </h2>
+
+    <p>
+        There is always something new to discover,
+        something meaningful to build and another opportunity
+        to become better than yesterday.
+    </p>
+
+    <a href="#home" class="primary-button">Back to the beginning ↑</a>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <a href="#home" class="logo">Code<span>Garden.</span></a>
+
+    <p>A digital garden of learning, ideas and growth.</p>
+
+    <div class="footer-bottom">
+        <span>© 2026 CodeGarden. Growing one day at a time.</span>
+
+        <span>Designed & Developed by Shrinidhi</span>
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
 
 </body>
 </html>
